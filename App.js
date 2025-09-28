@@ -22,11 +22,11 @@ const App = () => {
     <>
       {
       /**
-        * El StatusBar es el componente usado para controlar la zona del movil donde normalmente se muestra la hora, la batería el wifi etc...  
-        * https://reactnative.dev/docs/statusbar  
+        * El StatusBar es el componente usado para controlar la zona del movil donde normalmente se muestra la hora, la batería el wifi etc...
+        * https://reactnative.dev/docs/statusbar
         */
       }
-      <StatusBar 
+      <StatusBar
         backgroundColor="#FFFFFF"
         barStyle="dark-content"
       />
@@ -36,10 +36,8 @@ const App = () => {
 
         <NavigationContainer>
           <Tab.Navigator
+            style = {{height: '1000'}}
             swipeEnabled='true'
-            // tabBarOptions={{
-            //   showIcon: true,
-            // }}
             screenOptions={({ route }) => ({
               tabBarIcon: ({ focused, color, size}) => {
                 let iconName;
@@ -66,6 +64,7 @@ const App = () => {
 
           </Tab.Navigator>
         </NavigationContainer>
+
       </ScrollView>
     </>
   );

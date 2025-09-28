@@ -39,7 +39,7 @@ const Button = styled.TouchableOpacity`
 const Header = () => {
   return (
     <Container>
-      <Texto>facebook</Texto>
+      <Texto>Fakebook</Texto>
     <Row>
 
         <Button>
